@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMate - Genres</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h1>CineMate</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="genres.html">Genres</a></li>
+            <li><a href="suggest.html">Suggest</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h2>Browse by Genre</h2>
+
+        <div class="filter-bar">
+            <select id="genreFilter" onchange="filterMovies()">
+                <option value="all">All</option>
+                <option value="action">Action</option>
+                <option value="comedy">Comedy</option>
+                <option value="horror">Horror</option>
+                <option value="sci-fi">Sci-Fi</option>
+            </select>
+
+            <input type="text" id="searchBar" placeholder="Search Movie..." onkeyup="searchMovies()">
+        </div>
+
+        <div class="movie-grid" id="movieGrid">
+
+            <div class="movie-card" data-genre="action" data-title="Mad Max Fury Road">
+                <img src="action1.jpg">
+                <h3>Mad Max: Fury Road</h3>
+            </div>
+
+            <div class="movie-card" data-genre="comedy" data-title="Jumanji">
+                <img src="comedy1.jpg">
+                <h3>Jumanji</h3>
+            </div>
+
+            <div class="movie-card" data-genre="horror" data-title="The Conjuring">
+                <img src="horror1.jpg">
+                <h3>The Conjuring</h3>
+            </div>
+
+            <div class="movie-card" data-genre="sci-fi" data-title="Interstellar">
+                <img src="scifi1.jpg">
+                <h3>Interstellar</h3>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+<script src="script.js"></script>
+</html>
